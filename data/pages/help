@@ -1,0 +1,10 @@
+joylang0.1 - A Joyful Programming Language.
+The tool for running joylang programs or for help.
+
+Usage: joylang <command> [arguments]
+
+Commands:
+  help h - Prints the help page.
+  version v - Prints the version of the language.
+  run r - Runs a .jyl program file.
+  info-ydws - Prints info you don't wanna see.
